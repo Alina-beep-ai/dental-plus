@@ -50,6 +50,7 @@ $ogTypeFinal = $ogType ?? 'website';
         <div class="top-contacts">
             <span>Москва, ул. Примерная, 10</span>
             <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+            <a href="mailto:info@dental-plus.ru">info@dental-plus.ru</a>
             <span>Ежедневно 09:00–21:00</span>
         </div>
         <div>

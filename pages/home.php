@@ -24,7 +24,13 @@
 
         <div class="hero-right">
             <div class="hero-visual">
-                <img src="tooth.png.png" alt="" aria-hidden="true" class="floating-tooth">
+                <img src="images/tooth-400.webp"
+                     srcset="images/tooth-400.webp 400w, images/tooth-800.webp 800w"
+                     sizes="(max-width: 768px) 160px, 240px"
+                     alt="Стилизованное изображение зуба"
+                     width="240" height="240"
+                     loading="lazy"
+                     class="floating-tooth">
             </div>
             <div class="hero-card">
                 <h3>Быстрая запись</h3>
@@ -217,7 +223,7 @@
             </div>
         </div>
         <div class="about-image">
-            <img src="/clinic/a.png" alt="Современное оборудование клиники" style="width: 100%; height: 100%; object-fit: cover; border-radius: 18px;">
+            <img src="/clinic/a.png" alt="Современное оборудование клиники" style="width: 100%; height: 100%; object-fit: cover; border-radius: 18px;" loading="lazy" width="600" height="400">
         </div>
     </div>
 </section>
@@ -241,6 +247,8 @@
                             <?php if (!empty($doctor['photo_url'])): ?>
                                 <img src="<?= htmlspecialchars($doctor['photo_url']) ?>" 
                                      alt="<?= htmlspecialchars($doctor['fio'] ?? 'Врач') ?>"
+                                     loading="lazy"
+                                     width="300" height="300"
                                      style="width:100%; height:100%; object-fit:cover; object-position: top center;">
                             <?php else: ?>
                                 <?= mb_substr($doctor['fio'] ?? 'В', 0, 1, 'UTF-8') ?>

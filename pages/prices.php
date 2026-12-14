@@ -2,70 +2,82 @@
 
 <section class="page-header">
     <div class="container">
-        <h1>Прайс-лист</h1>
-        <p>Актуальные цены на основные услуги. Точная стоимость определяется после осмотра и составления плана лечения</p>
+        <h1>Цены на услуги</h1>
+        <p>Прозрачный прайс-лист. Стоимость фиксируется до начала лечения</p>
     </div>
 </section>
 
 <section class="section prices-section">
     <div class="container">
-        <h2 class="section-title" style="text-align:left;margin-bottom:24px;">Терапия и гигиена</h2>
+        <h2 class="section-title">Стоматологические услуги</h2>
+        <p class="section-subtitle">Актуальные цены на основные виды лечения. Точная стоимость определяется после консультации и диагностики</p>
+
         <table class="price-table">
-            <caption class="visually-hidden">Прайс-лист: терапия и гигиена</caption>
             <thead>
-                <tr><th scope="col">Услуга</th><th scope="col">Описание</th><th scope="col">Цена</th></tr>
+                <tr>
+                    <th>Услуга</th>
+                    <th>Цена</th>
+                </tr>
             </thead>
             <tbody>
-                <tr><td>Консультация терапевта</td><td>Осмотр, диагностика, план лечения</td><td class="price-value">1 500 ₽</td></tr>
-                <tr><td>Лечение кариеса (1 поверхность)</td><td>Композитная реставрация</td><td class="price-value">от 3 500 ₽</td></tr>
-                <tr><td>Лечение кариеса (2–3 поверхности)</td><td>Композитная реставрация</td><td class="price-value">от 5 500 ₽</td></tr>
-                <tr><td>Лечение пульпита (1 канал)</td><td>Эндодонтия под микроскопом</td><td class="price-value">от 6 500 ₽</td></tr>
-                <tr><td>Лечение пульпита (3 канала)</td><td>Эндодонтия под микроскопом</td><td class="price-value">от 12 000 ₽</td></tr>
-                <tr><td>Профессиональная гигиена</td><td>Ультразвук + Air-Flow + полировка</td><td class="price-value">4 500 ₽</td></tr>
-                <tr><td>Отбеливание Zoom</td><td>Профессиональное отбеливание</td><td class="price-value">от 18 000 ₽</td></tr>
+                <tr>
+                    <td data-label="Услуга">Первичная консультация</td>
+                    <td data-label="Цена" class="price-value">1 500 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Лечение кариеса (1 зуб)</td>
+                    <td data-label="Цена" class="price-value">от 3 500 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Лечение пульпита</td>
+                    <td data-label="Цена" class="price-value">от 6 000 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Профессиональная гигиена полости рта</td>
+                    <td data-label="Цена" class="price-value">4 500 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Удаление зуба</td>
+                    <td data-label="Цена" class="price-value">от 4 500 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Удаление зуба мудрости</td>
+                    <td data-label="Цена" class="price-value">от 8 000 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Имплантация зубов (имплант + установка)</td>
+                    <td data-label="Цена" class="price-value">от 35 000 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Имплантация «под ключ» (имплант + абатмент + коронка)</td>
+                    <td data-label="Цена" class="price-value">от 49 900 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Установка брекет-системы (1 челюсть)</td>
+                    <td data-label="Цена" class="price-value">от 45 000 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Элайнеры (курс)</td>
+                    <td data-label="Цена" class="price-value">от 120 000 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Коронка из диоксида циркония</td>
+                    <td data-label="Цена" class="price-value">от 18 000 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Виниры (1 зуб)</td>
+                    <td data-label="Цена" class="price-value">от 22 000 ₽</td>
+                </tr>
+                <tr>
+                    <td data-label="Услуга">Профессиональное отбеливание Zoom</td>
+                    <td data-label="Цена" class="price-value">от 12 000 ₽</td>
+                </tr>
             </tbody>
         </table>
 
-        <h2 class="section-title" style="text-align:left;margin:50px 0 24px;">Хирургия и имплантация</h2>
-        <table class="price-table">
-            <caption class="visually-hidden">Прайс-лист: хирургия и имплантация</caption>
-            <thead>
-                <tr><th scope="col">Услуга</th><th scope="col">Описание</th><th scope="col">Цена</th></tr>
-            </thead>
-            <tbody>
-                <tr><td>Удаление зуба простое</td><td>Атравматичное удаление</td><td class="price-value">от 4 500 ₽</td></tr>
-                <tr><td>Удаление зуба сложное</td><td>Ретинированный / дистопированный</td><td class="price-value">от 8 500 ₽</td></tr>
-                <tr><td>Установка импланта</td><td>Имплант + операция (без коронки)</td><td class="price-value">от 35 000 ₽</td></tr>
-                <tr><td>Имплант + коронка «под ключ»</td><td>Имплант, абатмент, коронка</td><td class="price-value">от 55 000 ₽</td></tr>
-                <tr><td>Синус-лифтинг закрытый</td><td>Наращивание кости</td><td class="price-value">от 30 000 ₽</td></tr>
-                <tr><td>Костная пластика</td><td>В зависимости от объёма</td><td class="price-value">от 25 000 ₽</td></tr>
-            </tbody>
-        </table>
-
-        <h2 class="section-title" style="text-align:left;margin:50px 0 24px;">Ортодонтия и протезирование</h2>
-        <table class="price-table">
-            <caption class="visually-hidden">Прайс-лист: ортодонтия и протезирование</caption>
-            <thead>
-                <tr><th scope="col">Услуга</th><th scope="col">Описание</th><th scope="col">Цена</th></tr>
-            </thead>
-            <tbody>
-                <tr><td>Консультация ортодонта</td><td>Осмотр + план лечения</td><td class="price-value">2 000 ₽</td></tr>
-                <tr><td>Металлические брекеты (1 челюсть)</td><td>Установка + наблюдение</td><td class="price-value">от 45 000 ₽</td></tr>
-                <tr><td>Керамические брекеты (1 челюсть)</td><td>Установка + наблюдение</td><td class="price-value">от 65 000 ₽</td></tr>
-                <tr><td>Элайнеры (полный курс)</td><td>Прозрачные каппы</td><td class="price-value">от 120 000 ₽</td></tr>
-                <tr><td>Коронка циркониевая</td><td>1 единица</td><td class="price-value">от 22 000 ₽</td></tr>
-                <tr><td>Винир керамический</td><td>1 единица</td><td class="price-value">от 25 000 ₽</td></tr>
-            </tbody>
-        </table>
-
-        <p style="margin-top:30px;color:#5a6a75;font-size:0.95rem;">
-            * Цены указаны ориентировочно. Итоговая стоимость зависит от сложности случая, выбранных материалов и объёма работ. 
-            После консультации вы получите подробный план лечения с фиксированными ценами. 
-            Возможна рассрочка 0% на срок до 12 месяцев.
+        <p style="margin-top:24px;font-size:0.9rem;color:#3D5A5E;text-align:center;">
+            Цены указаны в рублях. Стоимость может меняться в зависимости от сложности лечения.
+            Точный план лечения и стоимость — после консультации.
         </p>
-
-        <div style="text-align:center;margin-top:40px;">
-            <a href="index.php?page=booking" class="btn btn-primary btn-lg">Записаться на консультацию</a>
-        </div>
     </div>
 </section>

@@ -18,12 +18,12 @@
             <form method="post" action="index.php?page=booking">
                 <div class="form-group">
                     <label for="fio">ФИО *</label>
-                    <input type="text" id="fio" name="fio" placeholder="Иванов Иван Иванович" required>
+                    <input type="text" id="fio" name="fio" placeholder="Иванов Иван Иванович" required autocomplete="name">
                 </div>
 
                 <div class="form-group">
                     <label for="phone">Телефон *</label>
-                    <input type="tel" id="phone" name="phone" placeholder="+7 (900) 123-45-67" required>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (900) 123-45-67" required autocomplete="tel">
                 </div>
 
                 <div class="form-row">
