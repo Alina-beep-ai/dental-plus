@@ -1,6 +1,12 @@
 <?php
 $pageTitle = 'Как подготовиться к имплантации зубов: пошаговая инструкция';
 $metaDescription = 'Подробная инструкция: какие анализы сдать, что нельзя есть и как подготовиться к имплантации зубов. Советы врачей клиники «Дентал Плюс».';
+
+$ogTitle = 'Как подготовиться к имплантации зубов';
+$ogDescription = 'Разбираем, какие анализы сдать перед имплантацией, что нельзя есть накануне операции и что взять с собой в клинику.';
+$ogImage = 'http://localhost/clinic/og-preview.jpg';
+$ogUrl = 'http://localhost/clinic/index.php?page=article-implant';
+$ogType = 'article';
 ?>
 
 <section class="page-header">
@@ -29,11 +35,7 @@ $metaDescription = 'Подробная инструкция: какие анал
             "name": "Дентал Плюс"
           },
           "datePublished": "2026-12-01",
-          "dateModified": "2026-12-01",
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "http://localhost/clinic/index.php?page=article-implant"
-          }
+          "dateModified": "2026-12-01"
         }
         </script>
 
