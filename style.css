@@ -809,3 +809,10 @@ select:focus-visible, textarea:focus-visible,
     color: #3D5A5E !important;
     opacity: 1;
 }
+.article-content ul {
+    margin: 0 0 16px 20px;
+    list-style: disc !important;
+}
+.article-content li {
+    margin-bottom: 6px;
+}
