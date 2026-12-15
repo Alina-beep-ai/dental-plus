@@ -142,6 +142,7 @@ switch ($page) {
     case 'doctors':  include 'pages/doctor.php'; break;
     case 'prices':   include 'pages/prices.php'; break;
     case 'article-implant': include 'pages/article-implant.php'; break;
+    case 'subscribe': include 'pages/subscribe.php'; break;
     default:         include 'pages/home.php'; break;
 }
 

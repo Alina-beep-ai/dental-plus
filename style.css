@@ -873,3 +873,31 @@ select:focus-visible, textarea:focus-visible,
         line-height: 1.6;
     }
 }
+/* ===== ФОРМА ПОДПИСКИ ===== */
+.subscribe-section { background: #F4FBFC; padding: 48px 0; }
+.subscribe-box {
+    max-width: 520px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #D4F0F2;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.04);
+}
+.subscribe-box h3 { font-size: 1.3rem; margin-bottom: 8px; color: #1B4A4E; }
+.subscribe-box p { color: #3D5A5E; margin-bottom: 18px; }
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+.checkbox-group input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+.checkbox-group label { font-size: 0.9rem; color: #3D5A5E; cursor: pointer; }
+.subscribe-box .alert { margin-bottom: 14px; }
